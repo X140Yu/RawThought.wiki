@@ -1,1 +1,2 @@
-Notes!
+- [Reading Notes](https://github.com/X140Yu/RawThoughts/wiki/Reading-Notes)
+  - [万万没想到 - 用理工科思维理解世界]()
