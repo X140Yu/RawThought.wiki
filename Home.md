@@ -1,1 +1,1 @@
-Welcome to the RawThoughts wiki!
+[Reading Notes](https://github.com/X140Yu/RawThoughts/wiki/Reading-Notes)
